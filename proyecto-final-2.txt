@@ -1,0 +1,26 @@
+--------------------------
+Problematica:
+La empresa estadounidense "MegaDesign" esta realizando muebles pero muchas piezas no han 
+encajado correctamente debido a que los planos estan en cms y las maquinarias estan en 
+pulgadas.
+--------------------------
+
+--------------------------
+Algoritmo:
+1. Solicitar al usuario las medidas de las piezas del mueble en cms.
+2. Convertir las medidas de cms a pulgadas.
+3. Mostrar el mensaje de las medidas convertidas a pulgadas.
+--------------------------
+
+--------------------------
+Pseudocódigo:
+Inicio
+    # Paso 1: Pedir al usuario las medidas de la pieza del mueble en cms.
+    Mostrar msj: medida_en_cms = "Por favor, ingrese las medidas de la pieza en cms:"
+
+    # Paso 2: Convertir la medida de cms a pulgadas.
+    medida_en_pulgadas = medida_en_cms / 2.54 # Una pulgada son 2.54cm Por eso se hace esta medida.
+
+    # Paso 3: Mostrar el mensaje de las medidas de las piezas en pulgadas.
+    Mostrar msj: print("Las medidas de las piezas en pulgadas son: ", medida_en_pulgadas)
+Fin
